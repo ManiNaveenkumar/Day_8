@@ -1,0 +1,3 @@
+read_verilog addsub.v
+prep -top addsub
+show -format svg -prefix addsub_map addsub
